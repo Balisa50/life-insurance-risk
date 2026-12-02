@@ -3,7 +3,7 @@
 [![CI](https://github.com/Balisa50/life-insurance-risk/actions/workflows/ci.yml/badge.svg)](https://github.com/Balisa50/life-insurance-risk/actions/workflows/ci.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 
-Actuarial risk modelling for Sub-Saharan Africa. Built as part of learning actuarial science - wanted to implement proper mortality models from scratch rather than use a black-box package.
+Actuarial risk modelling for Sub-Saharan Africa. Built while studying actuarial science, to implement the mortality and survival models from first principles rather than through a packaged library.
 
 All data is synthetic. This demonstrates the method, it does not measure real mortality experience.
 
